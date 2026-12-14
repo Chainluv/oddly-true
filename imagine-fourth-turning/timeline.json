@@ -1,0 +1,1414 @@
+{
+ "paragraphs": [
+  {
+   "id": "o1",
+   "section": "open",
+   "start": 4.0,
+   "dur": 2.7003333333333335,
+   "sentences": [
+    [
+     4.0,
+     6.550333333333334,
+     "Imagine waking up in the year 2045."
+    ]
+   ]
+  },
+  {
+   "id": "o2",
+   "section": "open",
+   "start": 8.300333333333334,
+   "dur": 4.672041666666667,
+   "sentences": [
+    [
+     8.300333333333334,
+     12.822375000000001,
+     "Your children are growing up in a world almost unrecognizable to the one you inherited."
+    ]
+   ]
+  },
+  {
+   "id": "o3",
+   "section": "open",
+   "start": 13.972375000000001,
+   "dur": 7.329375,
+   "sentences": [
+    [
+     13.972375000000001,
+     17.240228448275865,
+     "Artificial intelligence has transformed the meaning of work."
+    ],
+    [
+     17.240228448275865,
+     21.15175,
+     "Entire industries that once employed millions of people have disappeared."
+    ]
+   ]
+  },
+  {
+   "id": "o4",
+   "section": "open",
+   "start": 21.90175,
+   "dur": 9.906208333333334,
+   "sentences": [
+    [
+     21.90175,
+     24.48275749559083,
+     "Neighborhoods have become communities again."
+    ],
+    [
+     24.48275749559083,
+     27.83806723985891,
+     "Education no longer revolves around memorizing information."
+    ],
+    [
+     27.83806723985891,
+     31.657958333333333,
+     "Medicine focuses more on preventing disease than simply treating it."
+    ]
+   ]
+  },
+  {
+   "id": "o5",
+   "section": "open",
+   "start": 32.40795833333333,
+   "dur": 8.012583333333334,
+   "sentences": [
+    [
+     32.40795833333333,
+     36.67241031073446,
+     "And for the first time in generations, millions of people are asking a different question."
+    ],
+    [
+     36.67241031073446,
+     37.916208804143125,
+     "Not, how do I survive?"
+    ],
+    [
+     37.916208804143125,
+     40.27054166666667,
+     "But, what do I want to contribute to the world?"
+    ]
+   ]
+  },
+  {
+   "id": "o6",
+   "section": "open",
+   "start": 41.82054166666667,
+   "dur": 6.77125,
+   "sentences": [
+    [
+     41.82054166666667,
+     43.58303267386091,
+     "It sounds like science fiction."
+    ],
+    [
+     43.58303267386091,
+     48.441791666666674,
+     "But what if the chaos we're experiencing today is actually the beginning of that transformation?"
+    ]
+   ]
+  },
+  {
+   "id": "o7",
+   "section": "open",
+   "start": 49.191791666666674,
+   "dur": 2.7105,
+   "sentences": [
+    [
+     49.191791666666674,
+     50.7448818306011,
+     "What if the world isn't ending?"
+    ],
+    [
+     50.7448818306011,
+     51.75229166666667,
+     "What if an era is?"
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "section": "seasons",
+   "start": 60.90229166666667,
+   "dur": 6.512833333333333,
+   "sentences": [
+    [
+     60.90229166666667,
+     67.265125,
+     "In the early 1990s, two American writers, William Strauss and Neil Howe, proposed a bold idea about history."
+    ]
+   ]
+  },
+  {
+   "id": "h2",
+   "section": "seasons",
+   "start": 68.015125,
+   "dur": 9.066958333333334,
+   "sentences": [
+    [
+     68.015125,
+     76.93208333333334,
+     "Their theory says that modern Anglo-American history moves in recurring cycles, each lasting roughly 80 to 100 years, about the length of a long human life."
+    ]
+   ]
+  },
+  {
+   "id": "h3",
+   "section": "seasons",
+   "start": 77.68208333333334,
+   "dur": 4.168125,
+   "sentences": [
+    [
+     77.68208333333334,
+     81.70020833333334,
+     "And each cycle, they argued, passes through four turnings, like the four seasons."
+    ]
+   ]
+  },
+  {
+   "id": "h4",
+   "section": "seasons",
+   "start": 82.45020833333334,
+   "dur": 5.643791666666667,
+   "sentences": [
+    [
+     82.45020833333334,
+     84.03316525423729,
+     "The First Turning is spring."
+    ],
+    [
+     84.03316525423729,
+     84.63841348870056,
+     "A High."
+    ],
+    [
+     84.63841348870056,
+     87.944,
+     "Institutions are strong, and people feel collectively optimistic."
+    ]
+   ]
+  },
+  {
+   "id": "h5",
+   "section": "seasons",
+   "start": 88.694,
+   "dur": 6.4122916666666665,
+   "sentences": [
+    [
+     88.694,
+     90.40634537760417,
+     "The Second Turning is summer."
+    ],
+    [
+     90.40634537760417,
+     91.335904296875,
+     "An Awakening."
+    ],
+    [
+     91.335904296875,
+     94.95629166666667,
+     "A time of spiritual searching, individuality and cultural rebellion."
+    ]
+   ]
+  },
+  {
+   "id": "h6",
+   "section": "seasons",
+   "start": 95.70629166666667,
+   "dur": 5.4715,
+   "sentences": [
+    [
+     95.70629166666667,
+     97.33630067567569,
+     "The Third Turning is autumn."
+    ],
+    [
+     97.33630067567569,
+     98.29512950450452,
+     "An Unraveling."
+    ],
+    [
+     98.29512950450452,
+     101.02779166666667,
+     "Trust in institutions fades, and society fragments."
+    ]
+   ]
+  },
+  {
+   "id": "h7",
+   "section": "seasons",
+   "start": 101.77779166666667,
+   "dur": 6.116333333333333,
+   "sentences": [
+    [
+     101.77779166666667,
+     103.68506215846995,
+     "And the Fourth Turning is winter."
+    ],
+    [
+     103.68506215846995,
+     104.41862773224044,
+     "A Crisis."
+    ],
+    [
+     104.41862773224044,
+     107.74412500000001,
+     "A period of upheaval that ends with the old order transformed."
+    ]
+   ]
+  },
+  {
+   "id": "h8",
+   "section": "seasons",
+   "start": 108.49412500000001,
+   "dur": 4.694958333333333,
+   "sentences": [
+    [
+     108.49412500000001,
+     113.03908333333334,
+     "According to this theory, civilizations experience seasons, just as nature does."
+    ]
+   ]
+  },
+  {
+   "id": "h9",
+   "section": "seasons",
+   "start": 113.78908333333334,
+   "dur": 2.8202083333333334,
+   "sentences": [
+    [
+     113.78908333333334,
+     116.45929166666667,
+     "And crisis creates the conditions for something new."
+    ]
+   ]
+  },
+  {
+   "id": "h10",
+   "section": "seasons",
+   "start": 118.00929166666667,
+   "dur": 7.6844166666666665,
+   "sentences": [
+    [
+     118.00929166666667,
+     120.85766869918699,
+     "Strauss and Howe pointed to three great American crises."
+    ],
+    [
+     120.85766869918699,
+     122.23591565040651,
+     "The American Revolution."
+    ],
+    [
+     122.23591565040651,
+     123.15474695121952,
+     "The Civil War."
+    ],
+    [
+     123.15474695121952,
+     125.54370833333334,
+     "The Great Depression and the Second World War."
+    ]
+   ]
+  },
+  {
+   "id": "h12",
+   "section": "seasons",
+   "start": 126.29370833333334,
+   "dur": 7.629958333333334,
+   "sentences": [
+    [
+     126.29370833333334,
+     128.95436465324386,
+     "But historical patterns are not laws of nature."
+    ],
+    [
+     128.95436465324386,
+     133.77366666666668,
+     "Many historians are skeptical of the theory, and critics say it's too loose to truly test."
+    ]
+   ]
+  },
+  {
+   "id": "h13",
+   "section": "seasons",
+   "start": 134.52366666666668,
+   "dur": 5.102083333333334,
+   "sentences": [
+    [
+     134.52366666666668,
+     136.67873996913582,
+     "Still, it raises an interesting question."
+    ],
+    [
+     136.67873996913582,
+     139.47575,
+     "What if we are living through another great transition?"
+    ]
+   ]
+  },
+  {
+   "id": "w1",
+   "section": "winter",
+   "start": 143.62575000000004,
+   "dur": 7.45525,
+   "sentences": [
+    [
+     143.62575000000004,
+     150.93100000000004,
+     "In a 2023 book, Neil Howe argued that America's current Fourth Turning began with the financial crisis of 2008."
+    ]
+   ]
+  },
+  {
+   "id": "w3",
+   "section": "winter",
+   "start": 151.68100000000004,
+   "dur": 8.744666666666667,
+   "sentences": [
+    [
+     151.68100000000004,
+     152.99205084745768,
+     "Economic instability."
+    ],
+    [
+     152.99205084745768,
+     154.30310169491528,
+     "Rising housing costs."
+    ],
+    [
+     154.30310169491528,
+     155.71126741996238,
+     "Political polarization."
+    ],
+    [
+     155.71126741996238,
+     157.45933521657255,
+     "Falling trust in institutions."
+    ],
+    [
+     157.45933521657255,
+     158.62471374764598,
+     "A global pandemic."
+    ],
+    [
+     158.62471374764598,
+     160.2756666666667,
+     "And artificial intelligence."
+    ]
+   ]
+  },
+  {
+   "id": "w4",
+   "section": "winter",
+   "start": 161.0256666666667,
+   "dur": 3.668875,
+   "sentences": [
+    [
+     161.0256666666667,
+     164.5445416666667,
+     "For an entire generation, adulthood has felt like a moving target."
+    ]
+   ]
+  },
+  {
+   "id": "w5",
+   "section": "winter",
+   "start": 165.2945416666667,
+   "dur": 5.717416666666667,
+   "sentences": [
+    [
+     165.2945416666667,
+     166.42359819347323,
+     "The promise was simple."
+    ],
+    [
+     166.42359819347323,
+     167.16332488344992,
+     "Go to school."
+    ],
+    [
+     167.16332488344992,
+     167.78625262237765,
+     "Get a job."
+    ],
+    [
+     167.78625262237765,
+     168.4091803613054,
+     "Work hard."
+    ],
+    [
+     168.4091803613054,
+     169.07104108391613,
+     "Buy a home."
+    ],
+    [
+     169.07104108391613,
+     169.8886337412588,
+     "Build a family."
+    ],
+    [
+     169.8886337412588,
+     170.86195833333338,
+     "Retire comfortably."
+    ]
+   ]
+  },
+  {
+   "id": "w6",
+   "section": "winter",
+   "start": 171.61195833333338,
+   "dur": 4.102083333333334,
+   "sentences": [
+    [
+     171.61195833333338,
+     175.5640416666667,
+     "But somewhere along the way, that promise became harder and harder to fulfill."
+    ]
+   ]
+  },
+  {
+   "id": "w7",
+   "section": "winter",
+   "start": 176.3140416666667,
+   "dur": 7.947,
+   "sentences": [
+    [
+     176.3140416666667,
+     180.8533909817352,
+     "Technology connected billions of people, yet many felt more isolated than ever."
+    ],
+    [
+     180.8533909817352,
+     184.1110416666667,
+     "Information became abundant, while trust became scarce."
+    ]
+   ]
+  },
+  {
+   "id": "w8",
+   "section": "winter",
+   "start": 184.8610416666667,
+   "dur": 7.28325,
+   "sentences": [
+    [
+     184.8610416666667,
+     191.9942916666667,
+     "And just as society was struggling to adapt, artificial intelligence arrived, with the potential to transform the economy itself."
+    ]
+   ]
+  },
+  {
+   "id": "w9",
+   "section": "winter",
+   "start": 192.7442916666667,
+   "dur": 6.369875,
+   "sentences": [
+    [
+     192.7442916666667,
+     196.9427072916667,
+     "Perhaps the greatest crisis of this era isn't simply economic or political."
+    ],
+    [
+     196.9427072916667,
+     198.9641666666667,
+     "Perhaps it's a crisis of meaning."
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "section": "reset",
+   "start": 203.91416666666672,
+   "dur": 4.6955,
+   "sentences": [
+    [
+     203.91416666666672,
+     205.07471985815607,
+     "Now, imagine this."
+    ],
+    [
+     205.07471985815607,
+     206.96061879432628,
+     "What follows is not a prediction."
+    ],
+    [
+     206.96061879432628,
+     208.45966666666672,
+     "It's one possible future."
+    ]
+   ]
+  },
+  {
+   "id": "r2",
+   "section": "reset",
+   "start": 209.80966666666671,
+   "dur": 10.910541666666667,
+   "sentences": [
+    [
+     209.80966666666671,
+     214.16393236434112,
+     "Imagine that sometime in the next decade, these pressures reach a breaking point."
+    ],
+    [
+     214.16393236434112,
+     220.57020833333337,
+     "Not through a single catastrophe, but through a series of changes that make the old systems harder and harder to maintain."
+    ]
+   ]
+  },
+  {
+   "id": "r3",
+   "section": "reset",
+   "start": 221.32020833333337,
+   "dur": 11.503375,
+   "sentences": [
+    [
+     221.32020833333337,
+     225.90228792974594,
+     "Artificial intelligence automates more administrative, creative and technical tasks."
+    ],
+    [
+     225.90228792974594,
+     229.3643036248132,
+     "Companies discover they can produce more with fewer employees."
+    ],
+    [
+     229.3643036248132,
+     232.67358333333337,
+     "Millions of workers are forced to reconsider their careers."
+    ]
+   ]
+  },
+  {
+   "id": "r4",
+   "section": "reset",
+   "start": 233.42358333333337,
+   "dur": 10.093708333333334,
+   "sentences": [
+    [
+     233.42358333333337,
+     239.55105765765768,
+     "Governments face growing pressure to rethink taxation, employment, education and the distribution of wealth."
+    ],
+    [
+     239.55105765765768,
+     243.3672916666667,
+     "The old relationship between labor and survival begins to change."
+    ]
+   ]
+  },
+  {
+   "id": "r5",
+   "section": "reset",
+   "start": 244.1172916666667,
+   "dur": 9.552125,
+   "sentences": [
+    [
+     244.1172916666667,
+     247.04582240437162,
+     "Some communities experiment with guaranteed income."
+    ],
+    [
+     247.04582240437162,
+     253.5194166666667,
+     "Others build cooperative businesses, shorter working weeks, public technology infrastructure and new forms of ownership."
+    ]
+   ]
+  },
+  {
+   "id": "r6",
+   "section": "reset",
+   "start": 254.2694166666667,
+   "dur": 5.621791666666667,
+   "sentences": [
+    [
+     254.2694166666667,
+     256.0465797720798,
+     "The transition is uncomfortable."
+    ],
+    [
+     256.0465797720798,
+     257.77697542735046,
+     "Some people benefit enormously."
+    ],
+    [
+     257.77697542735046,
+     259.74120833333336,
+     "Others struggle to find their place."
+    ]
+   ]
+  },
+  {
+   "id": "r7",
+   "section": "reset",
+   "start": 260.49120833333336,
+   "dur": 10.360291666666667,
+   "sentences": [
+    [
+     260.49120833333336,
+     264.475712398374,
+     "But eventually, society has to confront a question it can no longer avoid."
+    ],
+    [
+     264.475712398374,
+     270.7015,
+     "If machines can do more of the work that keeps civilization running, what should human beings be doing with their time?"
+    ]
+   ]
+  },
+  {
+   "id": "m1",
+   "section": "millennials",
+   "start": 275.2515,
+   "dur": 7.2087916666666665,
+   "sentences": [
+    [
+     275.2515,
+     282.31029166666667,
+     "Imagine that the generation once criticized for struggling to reach traditional adulthood becomes the generation that rebuilds it."
+    ]
+   ]
+  },
+  {
+   "id": "m2",
+   "section": "millennials",
+   "start": 283.06029166666667,
+   "dur": 8.055083333333334,
+   "sentences": [
+    [
+     283.06029166666667,
+     290.965375,
+     "Millennials, now in middle age, carry the memories of financial crises, technological revolutions, political division and a global pandemic."
+    ]
+   ]
+  },
+  {
+   "id": "m3",
+   "section": "millennials",
+   "start": 291.715375,
+   "dur": 6.803125,
+   "sentences": [
+    [
+     291.715375,
+     295.80960576923076,
+     "They remember life before smartphones became extensions of the human body."
+    ],
+    [
+     295.80960576923076,
+     298.3685,
+     "They grew up analog and came of age digital."
+    ]
+   ]
+  },
+  {
+   "id": "m4",
+   "section": "millennials",
+   "start": 299.1185,
+   "dur": 8.617958333333334,
+   "sentences": [
+    [
+     299.1185,
+     302.4278170498084,
+     "And perhaps those experiences become their greatest advantage."
+    ],
+    [
+     302.4278170498084,
+     307.5864583333333,
+     "Instead of rebuilding the exact world they inherited, they ask which parts of it were worth keeping."
+    ]
+   ]
+  },
+  {
+   "id": "m5",
+   "section": "millennials",
+   "start": 308.3364583333333,
+   "dur": 8.098,
+   "sentences": [
+    [
+     308.3364583333333,
+     310.38925303532005,
+     "Community becomes valuable again."
+    ],
+    [
+     310.38925303532005,
+     312.65259078366444,
+     "Financial literacy becomes essential."
+    ],
+    [
+     312.65259078366444,
+     316.2844583333333,
+     "Mental and physical well-being move to the center of education."
+    ]
+   ]
+  },
+  {
+   "id": "m6",
+   "section": "millennials",
+   "start": 317.0344583333333,
+   "dur": 8.282125,
+   "sentences": [
+    [
+     317.0344583333333,
+     320.3944381237525,
+     "Success starts to mean something more than accumulating wealth."
+    ],
+    [
+     320.3944381237525,
+     325.1665833333333,
+     "The generation that spent its youth searching for stability now has the chance to create it."
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "section": "genz",
+   "start": 329.3165833333333,
+   "dur": 5.8855,
+   "sentences": [
+    [
+     329.3165833333333,
+     334.0336300623053,
+     "Meanwhile, another generation begins reshaping the culture of this emerging world."
+    ],
+    [
+     334.0336300623053,
+     335.0520833333333,
+     "Generation Z."
+    ]
+   ]
+  },
+  {
+   "id": "g2",
+   "section": "genz",
+   "start": 335.8020833333333,
+   "dur": 6.013208333333333,
+   "sentences": [
+    [
+     335.8020833333333,
+     341.66529166666663,
+     "Raised inside the internet, they've seen both its extraordinary possibilities and its psychological costs."
+    ]
+   ]
+  },
+  {
+   "id": "g3",
+   "section": "genz",
+   "start": 342.41529166666663,
+   "dur": 7.32775,
+   "sentences": [
+    [
+     342.41529166666663,
+     349.59304166666664,
+     "But in a world where artificial intelligence can generate nearly unlimited content, something unexpected becomes valuable again."
+    ]
+   ]
+  },
+  {
+   "id": "g4",
+   "section": "genz",
+   "start": 350.34304166666664,
+   "dur": 4.607,
+   "sentences": [
+    [
+     350.34304166666664,
+     351.21606228522336,
+     "Authenticity."
+    ],
+    [
+     351.21606228522336,
+     352.3188251718213,
+     "Human experiences."
+    ],
+    [
+     352.3188251718213,
+     353.6053818728522,
+     "Original perspectives."
+    ],
+    [
+     353.6053818728522,
+     354.80004166666663,
+     "Physical connection."
+    ]
+   ]
+  },
+  {
+   "id": "g5",
+   "section": "genz",
+   "start": 356.15004166666665,
+   "dur": 4.386875,
+   "sentences": [
+    [
+     356.15004166666665,
+     360.38691666666665,
+     "Art made not because it can be made, but because someone has something meaningful to say."
+    ]
+   ]
+  },
+  {
+   "id": "g6",
+   "section": "genz",
+   "start": 361.13691666666665,
+   "dur": 10.971041666666666,
+   "sentences": [
+    [
+     361.13691666666665,
+     366.92999957912457,
+     "Imagine a cultural renaissance where technology becomes an instrument, not the center of human life."
+    ],
+    [
+     366.92999957912457,
+     371.9579583333333,
+     "Music, film, storytelling, architecture and design enter a new era of experimentation."
+    ]
+   ]
+  },
+  {
+   "id": "g7",
+   "section": "genz",
+   "start": 372.7079583333333,
+   "dur": 5.003,
+   "sentences": [
+    [
+     372.7079583333333,
+     377.5609583333333,
+     "Gen Z helps redefine what it means to be human in an increasingly artificial world."
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "section": "alpha",
+   "start": 381.7109583333333,
+   "dur": 5.716208333333333,
+   "sentences": [
+    [
+     381.7109583333333,
+     383.7305560471976,
+     "And then there is Generation Alpha."
+    ],
+    [
+     383.7305560471976,
+     387.27716666666663,
+     "A generation that never knew a world without intelligent machines."
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "section": "alpha",
+   "start": 388.02716666666663,
+   "dur": 4.83,
+   "sentences": [
+    [
+     388.02716666666663,
+     392.70716666666664,
+     "To them, artificial intelligence may feel as ordinary as electricity feels to us."
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "section": "alpha",
+   "start": 393.45716666666664,
+   "dur": 11.030583333333333,
+   "sentences": [
+    [
+     393.45716666666664,
+     398.7897297854785,
+     "Imagine children learning history by walking through immersive recreations of ancient cities."
+    ],
+    [
+     398.7897297854785,
+     404.33774999999997,
+     "Imagine education that adapts to each child, instead of forcing every child into the same system."
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "section": "alpha",
+   "start": 405.08774999999997,
+   "dur": 9.45525,
+   "sentences": [
+    [
+     405.08774999999997,
+     409.2645383522727,
+     "Imagine healthcare that can spot certain diseases before symptoms appear."
+    ],
+    [
+     409.2645383522727,
+     414.393,
+     "Imagine cities designed around clean energy, green space, walkability and human connection."
+    ]
+   ]
+  },
+  {
+   "id": "a6",
+   "section": "alpha",
+   "start": 415.143,
+   "dur": 9.168083333333334,
+   "sentences": [
+    [
+     415.143,
+     417.2649019607843,
+     "Millennials teach them resilience."
+    ],
+    [
+     417.2649019607843,
+     419.598994117647,
+     "Generation Z teaches them imagination."
+    ],
+    [
+     419.598994117647,
+     424.1610833333333,
+     "And Generation Alpha inherits the responsibility of deciding what to build next."
+    ]
+   ]
+  },
+  {
+   "id": "a7",
+   "section": "alpha",
+   "start": 424.9110833333333,
+   "dur": 10.459375,
+   "sentences": [
+    [
+     424.9110833333333,
+     427.5389632352941,
+     "Perhaps they become the architects of renewal."
+    ],
+    [
+     427.5389632352941,
+     435.2204583333333,
+     "Not because their generation is destined to save humanity, but because every generation inherits the consequences of the decisions made before it."
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "section": "day",
+   "start": 439.5704583333333,
+   "dur": 4.054791666666667,
+   "sentences": [
+    [
+     439.5704583333333,
+     443.47524999999996,
+     "Imagine waking up on an ordinary Tuesday morning in 2045."
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "section": "day",
+   "start": 444.82525,
+   "dur": 8.590208333333333,
+   "sentences": [
+    [
+     444.82525,
+     447.25117814371254,
+     "Your home produces much of its own energy."
+    ],
+    [
+     447.25117814371254,
+     453.2654583333333,
+     "Your AI assistant helps organize your responsibilities, keep an eye on your health and handle routine paperwork."
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "section": "day",
+   "start": 454.0154583333333,
+   "dur": 7.464291666666667,
+   "sentences": [
+    [
+     454.0154583333333,
+     461.32975,
+     "Your child walks to a neighborhood learning center, where education blends technology, practical skills, creativity and human interaction."
+    ]
+   ]
+  },
+  {
+   "id": "d4",
+   "section": "day",
+   "start": 462.07975,
+   "dur": 7.440791666666667,
+   "sentences": [
+    [
+     462.07975,
+     462.95464499999997,
+     "You still work."
+    ],
+    [
+     462.95464499999997,
+     465.49600666666663,
+     "But perhaps you work fewer hours than your parents did."
+    ],
+    [
+     465.49600666666663,
+     467.204135,
+     "Some of your time goes to creating."
+    ],
+    [
+     467.204135,
+     468.16235333333333,
+     "Some to learning."
+    ],
+    [
+     468.16235333333333,
+     469.37054166666667,
+     "Some to your community."
+    ]
+   ]
+  },
+  {
+   "id": "d5",
+   "section": "day",
+   "start": 470.12054166666667,
+   "dur": 6.3875416666666665,
+   "sentences": [
+    [
+     470.12054166666667,
+     473.9264992937853,
+     "Local businesses sit alongside highly automated global industries."
+    ],
+    [
+     473.9264992937853,
+     476.35808333333335,
+     "Neighborhood gardens grow fresh produce."
+    ]
+   ]
+  },
+  {
+   "id": "d6",
+   "section": "day",
+   "start": 477.10808333333335,
+   "dur": 5.444416666666666,
+   "sentences": [
+    [
+     477.10808333333335,
+     478.6138348623853,
+     "Technology is everywhere."
+    ],
+    [
+     478.6138348623853,
+     482.40250000000003,
+     "But the most valuable experiences are the ones that can't be downloaded."
+    ]
+   ]
+  },
+  {
+   "id": "d7",
+   "section": "day",
+   "start": 483.15250000000003,
+   "dur": 7.152583333333333,
+   "sentences": [
+    [
+     483.15250000000003,
+     484.6289482931727,
+     "A conversation with a friend."
+    ],
+    [
+     484.6289482931727,
+     485.8944754016065,
+     "A meal with your family."
+    ],
+    [
+     485.8944754016065,
+     487.5396606425703,
+     "Making something with your hands."
+    ],
+    [
+     487.5396606425703,
+     490.1550833333334,
+     "Watching the sunset without feeling the need to film it."
+    ]
+   ]
+  },
+  {
+   "id": "d8",
+   "section": "day",
+   "start": 492.50508333333335,
+   "dur": 5.538625,
+   "sentences": [
+    [
+     492.50508333333335,
+     494.6505543981482,
+     "Humanity hasn't abandoned technology."
+    ],
+    [
+     494.6505543981482,
+     497.89370833333334,
+     "It has simply started to reconsider what technology is for."
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "section": "risk",
+   "start": 502.04370833333337,
+   "dur": 2.1850416666666668,
+   "sentences": [
+    [
+     502.04370833333337,
+     504.07875,
+     "Of course, none of this is guaranteed."
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "section": "risk",
+   "start": 505.42875000000004,
+   "dur": 5.943416666666667,
+   "sentences": [
+    [
+     505.42875000000004,
+     511.2221666666667,
+     "The same artificial intelligence that could lighten the burden of work could also concentrate wealth and power."
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "section": "risk",
+   "start": 511.9721666666667,
+   "dur": 9.080208333333333,
+   "sentences": [
+    [
+     511.9721666666667,
+     515.8915358796296,
+     "The same technology that could improve healthcare could threaten privacy."
+    ],
+    [
+     515.8915358796296,
+     520.902375,
+     "The same systems that could connect communities could become tools of surveillance and control."
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "section": "risk",
+   "start": 521.652375,
+   "dur": 9.487875,
+   "sentences": [
+    [
+     521.652375,
+     525.3227536127167,
+     "A crisis does not automatically produce a better civilization."
+    ],
+    [
+     525.3227536127167,
+     530.9902500000001,
+     "History offers examples of renewal, but also of societies that failed to learn from their mistakes."
+    ]
+   ]
+  },
+  {
+   "id": "k5",
+   "section": "risk",
+   "start": 531.7402500000001,
+   "dur": 9.071791666666666,
+   "sentences": [
+    [
+     531.7402500000001,
+     534.26888614082,
+     "The Fourth Turning is a theory, not a prophecy."
+    ],
+    [
+     534.26888614082,
+     537.0360728609626,
+     "The future won't be decided by a generational cycle."
+    ],
+    [
+     537.0360728609626,
+     540.6620416666667,
+     "It will be decided by the choices people make while living through it."
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "section": "end",
+   "start": 545.2120416666667,
+   "dur": 7.88875,
+   "sentences": [
+    [
+     545.2120416666667,
+     552.9507916666666,
+     "Perhaps future generations will look back at the early twenty-first century the way we look back at the Great Depression, or the Industrial Revolution."
+    ]
+   ]
+  },
+  {
+   "id": "e2",
+   "section": "end",
+   "start": 553.7007916666666,
+   "dur": 5.460958333333333,
+   "sentences": [
+    [
+     553.7007916666666,
+     559.01175,
+     "A difficult, confusing, transformative period, when the old world was giving way to something new."
+    ]
+   ]
+  },
+  {
+   "id": "e4",
+   "section": "end",
+   "start": 559.76175,
+   "dur": 7.6418333333333335,
+   "sentences": [
+    [
+     559.76175,
+     564.5508333333333,
+     "And perhaps the greatest opportunity of our lifetime isn't to return to the world we once knew."
+    ],
+    [
+     564.5508333333333,
+     567.2535833333334,
+     "But to build a world that has never existed before."
+    ]
+   ]
+  },
+  {
+   "id": "e5",
+   "section": "end",
+   "start": 568.6035833333333,
+   "dur": 6.6135,
+   "sentences": [
+    [
+     568.6035833333333,
+     575.0670833333332,
+     "A world where progress is measured not only by what machines can do, but by what human beings are finally free to become."
+    ]
+   ]
+  },
+  {
+   "id": "e6",
+   "section": "end",
+   "start": 575.8170833333332,
+   "dur": 3.740083333333333,
+   "sentences": [
+    [
+     575.8170833333332,
+     577.8558960905349,
+     "We don't know what comes after this era."
+    ],
+    [
+     577.8558960905349,
+     579.4071666666666,
+     "But imagine what it could be."
+    ]
+   ]
+  },
+  {
+   "id": "e7",
+   "section": "end",
+   "start": 586.5571666666666,
+   "dur": 0.7516666666666667,
+   "sentences": [
+    [
+     586.5571666666666,
+     587.1588333333333,
+     "No way."
+    ]
+   ]
+  }
+ ],
+ "sections": {
+  "open": [
+   4.0,
+   53.10229166666667
+  ],
+  "title": [
+   53.10229166666667,
+   58.10229166666667
+  ],
+  "seasons": [
+   58.10229166666667,
+   140.82575000000003
+  ],
+  "winter": [
+   140.82575000000003,
+   201.1141666666667
+  ],
+  "reset": [
+   201.1141666666667,
+   272.4515
+  ],
+  "millennials": [
+   272.4515,
+   326.5165833333333
+  ],
+  "genz": [
+   326.5165833333333,
+   378.91095833333327
+  ],
+  "alpha": [
+   378.91095833333327,
+   436.7704583333333
+  ],
+  "day": [
+   436.7704583333333,
+   499.24370833333336
+  ],
+  "risk": [
+   499.24370833333336,
+   542.4120416666667
+  ],
+  "end": [
+   542.4120416666667,
+   599.3088333333333
+  ]
+ },
+ "chapters": [
+  [
+   58.10229166666667,
+   60.90229166666667,
+   "HISTORY MOVES IN SEASONS"
+  ],
+  [
+   140.82575000000003,
+   143.62575000000004,
+   "THE WINTER OF AN ERA"
+  ],
+  [
+   201.1141666666667,
+   203.91416666666672,
+   "THE RESET"
+  ],
+  [
+   272.4515,
+   275.2515,
+   "THE MILLENNIALS WHO REBUILT THE WORLD"
+  ],
+  [
+   326.5165833333333,
+   329.3165833333333,
+   "GEN Z AND THE CULTURAL RENAISSANCE"
+  ],
+  [
+   378.91095833333327,
+   381.7109583333333,
+   "GENERATION ALPHA"
+  ],
+  [
+   436.7704583333333,
+   439.5704583333333,
+   "A DAY IN THE YEAR 2045"
+  ],
+  [
+   499.24370833333336,
+   502.04370833333337,
+   "THE FUTURE IS NOT GUARANTEED"
+  ],
+  [
+   542.4120416666667,
+   545.2120416666667,
+   "THE BEGINNING OF SOMETHING NEW"
+  ]
+ ],
+ "duration": 599.31
+}

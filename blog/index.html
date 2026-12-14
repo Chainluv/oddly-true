@@ -394,10 +394,22 @@ const POSTS = [
       "It took 42 minutes. North Korea didn't fight back, and Kim Il-sung sent a message calling the incident regrettable. All that firepower, for one tree."
     ],
     checked: ["\"813 men\" and the USS Midway task force couldn't be confirmed, so they're left out.", "The attack isn't depicted; the officers' names appear on a plain memorial card."],
-    sources: [["Wikipedia: Panmunjom axe murder incident", WIKI + "Panmunjom_axe_murder_incident"], ["Korea Times, Aug 2026", "https://www.koreatimes.co.kr/southkorea/globalcommunity/20260818/morning-calm-tales-the-tree-at-panmunjeom-50-years-later"], ["GlobalSecurity: Operation Paul Bunyan", "https://www.globalsecurity.org/military/ops/paul_bunyan.htm"], ["Full source list", REPO + "dmz-tree/sources.md"]] }
+    sources: [["Wikipedia: Panmunjom axe murder incident", WIKI + "Panmunjom_axe_murder_incident"], ["Korea Times, Aug 2026", "https://www.koreatimes.co.kr/southkorea/globalcommunity/20260818/morning-calm-tales-the-tree-at-panmunjeom-50-years-later"], ["GlobalSecurity: Operation Paul Bunyan", "https://www.globalsecurity.org/military/ops/paul_bunyan.htm"], ["Full source list", REPO + "dmz-tree/sources.md"]] },
+  { slug: "imagine-fourth-turning", kind: "Imagine This", series: "Imagine This · Episode 01", year: "2045", title: "The world after *the Fourth Turning*",
+    video: "imagine-fourth-turning/no-way-imagine-fourth-turning.mp4",
+    stat: { text: "9:59", label: "the full episode, 16:9" },
+    dateline: "A possible future · not a prediction",
+    lede: "Imagine waking up in 2045. What if the chaos of the last two decades isn't the end of the world, but the end of an era?",
+    body: [
+      "The premiere of IMAGINE THIS starts with a debated idea: William Strauss and Neil Howe's theory that modern Anglo-American history moves in cycles of roughly 80 to 100 years, with four seasons — a High, an Awakening, an Unraveling and a Crisis. Neil Howe argues the current Crisis began with the 2008 financial crisis. Many historians are skeptical.",
+      "From there, the episode imagines one possible future: work changed by AI, local experiments with new ways to live, the Millennials who rebuild, a Gen Z cultural renaissance, a Generation Alpha that grows up with intelligent machines, and one ordinary Tuesday in 2045.",
+      "It also shows how it could go wrong. The Fourth Turning is a theory, not a prophecy, and the future will be decided by the choices people make."
+    ],
+    checked: ["The theory is labeled as debated throughout, and every future scene is tagged \"POSSIBLE FUTURE\".", "No statistics or quotations are invented; the one chart is labeled illustrative."],
+    sources: [["Strauss–Howe generational theory (Wikipedia)", WIKI + "Strauss%E2%80%93Howe_generational_theory"], ["Neil Howe, The Fourth Turning Is Here (2023)", "https://www.simonandschuster.ca/books/The-Fourth-Turning-Is-Here/Neil-Howe/9781982173739"], ["Big Think: the theory and its critics", "https://bigthink.com/the-past/strauss-howe-generational-theory-revolution-america/"], ["Episode notes and script", REPO + "imagine-fourth-turning/README.md"]] }
 ];
 
-const FILTERS = ["All", "History", "News", "Series"];
+const FILTERS = ["All", "History", "News", "Series", "Imagine This"];
 let filter = "All";
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const $ = (s, el = document) => el.querySelector(s);
@@ -433,10 +445,10 @@ function media(p, cls) {
 function tagFor(p) { return p.series || (p.kind === "News" ? "NO WAY. News" : "NO WAY. History"); }
 
 function renderHome() {
-  const list = POSTS.filter(p => filter === "All" || (filter === "Series" ? p.series : p.kind === filter));
+  const list = POSTS.filter(p => filter === "All" || (filter === "Series" ? (p.series && p.kind !== "Imagine This") : p.kind === filter));
   $("#app").innerHTML = `
     <div class="filters" role="group" aria-label="Filter posts">
-      ${FILTERS.map(f => `<button class="chip" type="button" id="f-${f}" aria-pressed="${f === filter}">${f}</button>`).join("")}
+      ${FILTERS.map(f => `<button class="chip" type="button" id="f-${f.replace(/ /g, "-")}" aria-pressed="${f === filter}">${f}</button>`).join("")}
       <span class="count">${list.length} ${list.length === 1 ? "story" : "stories"}</span>
     </div>
     <div class="grid">
@@ -451,7 +463,7 @@ function renderHome() {
           </span>
         </a>`).join("")}
     </div>`;
-  FILTERS.forEach(f => $("#f-" + f).addEventListener("click", () => { filter = f; renderHome(); }));
+  FILTERS.forEach(f => $("#f-" + f.replace(/ /g, "-")).addEventListener("click", () => { filter = f; renderHome(); }));
   wireVideos();
 }
 
@@ -469,7 +481,7 @@ function renderPost(p) {
         <p class="lede">${esc(p.lede)}</p>
         <div class="body">${p.body.map(b => `<p>${esc(b)}</p>`).join("")}</div>
         <div class="actions">
-          <a class="btn" href="${REPO + p.video}" target="_blank" rel="noopener">Watch the Short ↗</a>
+          <a class="btn" href="${REPO + p.video}" target="_blank" rel="noopener">${p.kind === "Imagine This" ? "Watch the episode" : "Watch the Short"} ↗</a>
           ${p.long ? `<a class="btn ghost" href="${REPO + p.long}" target="_blank" rel="noopener">Watch the long version ↗</a>` : ""}
         </div>
         <section class="checked"><h2>What we checked</h2><ul>${p.checked.map(c => `<li>${esc(c)}</li>`).join("")}</ul></section>
