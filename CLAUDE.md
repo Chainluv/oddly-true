@@ -48,6 +48,7 @@ These rules apply to every episode and override an episode prompt when they conf
    - before/after splits
 
 ## Series format
+- **Paused (Dec 14, 2026): Derrick is experimenting, so skip series categories and on-screen series tags until he says to bring them back.** The rest of this section applies only once that happens.
 - Every Short belongs to a numbered series, shown on screen as a small tag (e.g. "FORGOTTEN ATTACKS #1"). The tag sits in the top safe area for the whole video and stays out of the hook's way.
 - Track series numbers in `IDEAS.md`. Starting series:
   - America's Forgotten Attacks

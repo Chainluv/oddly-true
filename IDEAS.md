@@ -6,6 +6,8 @@ Rules for adding ideas are in `CLAUDE.md`:
 - Verify the sources before scripting.
 
 ## Series numbers
+
+**Paused (Dec 14, 2026):** series categories are off while experimenting. New videos get no series tag, and the series column in the queue below is just a note.
 | Series | Next # | Made so far |
 |---|---|---|
 | America's Forgotten Attacks | 3 | #1 Black Tom explosion (`black-tom/`), #2 DMZ tree (`dmz-tree/`) |
