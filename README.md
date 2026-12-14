@@ -48,6 +48,7 @@ Each episode folder holds the finished MP4 plus the code that renders it.
 | IMAGINE THIS · Short #1 — What If Nobody Had to Work? (hypothetical, 50s) | [`imagine-no-work/no-way-imagine-no-work.mp4`](imagine-no-work/no-way-imagine-no-work.mp4) |
 | Black Markets for Normal Things #1 — People Are Literally Selling Land on the Moon (44s) | [`moon-land/no-way-moon-land.mp4`](moon-land/no-way-moon-land.mp4) |
 | The Most Ridiculous Marathon Ever (1904, 40s) | [`marathon-1904/no-way-marathon-1904.mp4`](marathon-1904/no-way-marathon-1904.mp4) |
+| Michael Jordan Was Paid Millions Not to Play Basketball (1993–95, 40s) | [`jordan-paid/no-way-jordan-paid.mp4`](jordan-paid/no-way-jordan-paid.mp4) |
 
 ## Long form
 
