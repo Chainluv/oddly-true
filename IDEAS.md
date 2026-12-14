@@ -10,7 +10,7 @@ Rules for adding ideas are in `CLAUDE.md`:
 |---|---|---|
 | America's Forgotten Attacks | 2 | #1 Black Tom explosion (`black-tom/`) |
 | Petty Crimes, Massive Damage | 2 | #1 James Scott levee (`levee-scott/`) |
-| Numbers That Shouldn't Be Real | 2 | #1 Highway 110 jam (`g110-jam/`) |
+| Numbers That Shouldn't Be Real | 3 | #1 Highway 110 jam (`g110-jam/`), #2 cheese bank (`cheese-bank/`) |
 | Black Markets for Normal Things | 1 | (none yet) |
 | Countries That Didn't Last | 1 | (none yet) |
 | Deaths That Shouldn't Happen | 1 | (none yet) |
