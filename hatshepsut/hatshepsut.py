@@ -178,7 +178,7 @@ def s_king(t):
             x0, x1 = 120 + lv * 110, W - 120 - lv * 110
             d.rectangle([x0, y0 - 130 * kk, x1, y0], fill=(236, 220, 186, 255))
             for x in range(int(x0) + 20, int(x1) - 10, 44):
-                d.rectangle([x, y0 - 120 * kk, x + 18, y0 - 8], fill=(200, 180, 140, 255))
+                d.rectangle([x, min(y0 - 120 * kk, y0 - 8), x + 18, y0 - 8], fill=(200, 180, 140, 255))
         d.polygon([(470, 1100), (610, 1100), (580, 1240), (500, 1240)], fill=(226, 206, 166, 255))  # ramp
         T(d, "ONE OF EGYPT'S", 300, 66, (40, 24, 16), fade(t, tt))
         T(d, "GRANDEST TEMPLES", 390, 76, (40, 24, 16), fade(t, tt + 0.2))
