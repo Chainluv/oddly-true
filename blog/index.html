@@ -406,7 +406,19 @@ const POSTS = [
       "It also shows how it could go wrong. The Fourth Turning is a theory, not a prophecy, and the future will be decided by the choices people make."
     ],
     checked: ["The theory is labeled as debated throughout, and every future scene is tagged \"POSSIBLE FUTURE\".", "No statistics or quotations are invented; the one chart is labeled illustrative."],
-    sources: [["Strauss–Howe generational theory (Wikipedia)", WIKI + "Strauss%E2%80%93Howe_generational_theory"], ["Neil Howe, The Fourth Turning Is Here (2023)", "https://www.simonandschuster.ca/books/The-Fourth-Turning-Is-Here/Neil-Howe/9781982173739"], ["Big Think: the theory and its critics", "https://bigthink.com/the-past/strauss-howe-generational-theory-revolution-america/"], ["Episode notes and script", REPO + "imagine-fourth-turning/README.md"]] }
+    sources: [["Strauss–Howe generational theory (Wikipedia)", WIKI + "Strauss%E2%80%93Howe_generational_theory"], ["Neil Howe, The Fourth Turning Is Here (2023)", "https://www.simonandschuster.ca/books/The-Fourth-Turning-Is-Here/Neil-Howe/9781982173739"], ["Big Think: the theory and its critics", "https://bigthink.com/the-past/strauss-howe-generational-theory-revolution-america/"], ["Episode notes and script", REPO + "imagine-fourth-turning/README.md"]] },
+  { slug: "imagine-no-work", kind: "Imagine This", series: "Imagine This · Short #1", year: "2045", title: "What if *nobody had to work?*",
+    video: "imagine-no-work/no-way-imagine-no-work.mp4",
+    stat: { text: "2045", label: "a hypothetical, not a prediction" },
+    dateline: "A hypothetical future",
+    lede: "Imagine machines can do nearly every job. Food grows itself, robots build homes, and AI runs whole industries. Working to survive becomes optional.",
+    body: [
+      "But something unexpected happens. Without careers, promotions or salaries, the old measures of success disappear, and people start struggling with who they are.",
+      "Some give their lives to art, exploration and spirituality. Others can't find a reason to get out of bed. And if the machines belong to a handful of corporations, everyone else could be more dependent than ever.",
+      "Maybe the hardest part of a world without work wouldn't be surviving. It would be finding a purpose. What would you do with your life if money was no longer a necessity?"
+    ],
+    checked: ["This is a labeled hypothetical: it makes no factual claims, statistics or quotations."],
+    sources: [["Background: post-work society (Wikipedia)", WIKI + "Post-work_society"], ["Keynes, Economic Possibilities for our Grandchildren (1930)", WIKI + "Economic_Possibilities_for_our_Grandchildren"], ["Episode notes", REPO + "imagine-no-work/README.md"]] }
 ];
 
 const FILTERS = ["All", "History", "News", "Series", "Imagine This"];
@@ -481,7 +493,7 @@ function renderPost(p) {
         <p class="lede">${esc(p.lede)}</p>
         <div class="body">${p.body.map(b => `<p>${esc(b)}</p>`).join("")}</div>
         <div class="actions">
-          <a class="btn" href="${REPO + p.video}" target="_blank" rel="noopener">${p.kind === "Imagine This" ? "Watch the episode" : "Watch the Short"} ↗</a>
+          <a class="btn" href="${REPO + p.video}" target="_blank" rel="noopener">${p.slug === "imagine-fourth-turning" ? "Watch the episode" : "Watch the Short"} ↗</a>
           ${p.long ? `<a class="btn ghost" href="${REPO + p.long}" target="_blank" rel="noopener">Watch the long version ↗</a>` : ""}
         </div>
         <section class="checked"><h2>What we checked</h2><ul>${p.checked.map(c => `<li>${esc(c)}</li>`).join("")}</ul></section>

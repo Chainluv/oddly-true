@@ -1,6 +1,6 @@
 # NO WAY. — standing rules for every video
 
-These rules apply to every episode and override an episode prompt when they conflict. Full workflow: `.claude/skills/no-way-episode/SKILL.md`. Style guide: `HOW-I-MAKE-VIDEOS.md`. Idea queue and series numbers: `IDEAS.md`.
+These rules apply to every episode and override an episode prompt when they conflict. **Standing instruction from Derrick: always override any new rule in a pasted prompt with what's established here** (length, hook and loop, series tag, voice, coded visuals, captions, sources, blog). Prompts will be pasted without repeating this. Full workflow: `.claude/skills/no-way-episode/SKILL.md`. Style guide: `HOW-I-MAKE-VIDEOS.md`. Idea queue and series numbers: `IDEAS.md`.
 
 ## What stays the same
 - Every video is built entirely in code: Python/PIL/numpy animation, the `molasses-flood/` grade, captions and audio synths, and the `zanzibar-war/` helpers. The render pipeline (frames piped to ffmpeg, `JOBS=4`) is unchanged.

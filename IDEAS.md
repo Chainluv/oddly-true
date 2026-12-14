@@ -14,6 +14,7 @@ Rules for adding ideas are in `CLAUDE.md`:
 | Black Markets for Normal Things | 1 | (none yet) |
 | Countries That Didn't Last | 1 | (none yet) |
 | Deaths That Shouldn't Happen | 1 | (none yet) |
+| Imagine This (Shorts) | 2 | #1 What If Nobody Had to Work? (`imagine-no-work/`). The long-form episodes are numbered separately (Ep. 01: `imagine-fourth-turning/`) |
 
 ## Queue (sources not verified yet; score before scripting)
 
