@@ -49,6 +49,8 @@ Each episode folder holds the finished MP4 plus the code that renders it.
 | Black Markets for Normal Things #1 — People Are Literally Selling Land on the Moon (44s) | [`moon-land/no-way-moon-land.mp4`](moon-land/no-way-moon-land.mp4) |
 | The Most Ridiculous Marathon Ever (1904, 40s) | [`marathon-1904/no-way-marathon-1904.mp4`](marathon-1904/no-way-marathon-1904.mp4) |
 | Michael Jordan Was Paid Millions Not to Play Basketball (1993–95, 40s) | [`jordan-paid/no-way-jordan-paid.mp4`](jordan-paid/no-way-jordan-paid.mp4) |
+| The Ship That Exploded and Destroyed a City (Halifax, 1917, 44s) | [`halifax-1917/no-way-halifax-1917.mp4`](halifax-1917/no-way-halifax-1917.mp4) |
+| The Day the Sky Turned Black Across America (Black Sunday, 1935, 39s) | [`black-sunday/no-way-black-sunday.mp4`](black-sunday/no-way-black-sunday.mp4) |
 
 ## Long form
 
