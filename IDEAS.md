@@ -11,7 +11,7 @@ Rules for adding ideas are in `CLAUDE.md`:
 | America's Forgotten Attacks | 3 | #1 Black Tom explosion (`black-tom/`), #2 DMZ tree (`dmz-tree/`) |
 | Petty Crimes, Massive Damage | 2 | #1 James Scott levee (`levee-scott/`) |
 | Numbers That Shouldn't Be Real | 3 | #1 Highway 110 jam (`g110-jam/`), #2 cheese bank (`cheese-bank/`) |
-| Black Markets for Normal Things | 1 | (none yet) |
+| Black Markets for Normal Things | 2 | #1 Moon land deeds (`moon-land/`) |
 | Countries That Didn't Last | 1 | (none yet) |
 | Deaths That Shouldn't Happen | 1 | (none yet) |
 | Imagine This (Shorts) | 2 | #1 What If Nobody Had to Work? (`imagine-no-work/`). The long-form episodes are numbered separately (Ep. 01: `imagine-fourth-turning/`) |
