@@ -52,6 +52,7 @@ Each episode folder holds the finished MP4 plus the code that renders it.
 | The Ship That Exploded and Destroyed a City (Halifax, 1917, 44s) | [`halifax-1917/no-way-halifax-1917.mp4`](halifax-1917/no-way-halifax-1917.mp4) |
 | The Day the Sky Turned Black Across America (Black Sunday, 1935, 39s) | [`black-sunday/no-way-black-sunday.mp4`](black-sunday/no-way-black-sunday.mp4) |
 | The Day Almost 1.5 Million Balloons Fell on Cleveland (Balloonfest '86, 44s) | [`balloonfest-1986/no-way-balloonfest-1986.mp4`](balloonfest-1986/no-way-balloonfest-1986.mp4) |
+| The Lake That Killed an Entire Village Overnight (Lake Nyos, 1986, 43s) | [`lake-nyos/no-way-lake-nyos.mp4`](lake-nyos/no-way-lake-nyos.mp4) |
 
 ## Long form
 
