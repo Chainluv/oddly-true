@@ -66,6 +66,7 @@ Each episode folder holds the finished MP4 plus the code that renders it.
 | Niagara Falls Went Silent, 1848 (47s) | [`niagara-1848/no-way-niagara-1848.mp4`](niagara-1848/no-way-niagara-1848.mp4) |
 | The CIA's Submarine Heist (47s) | [`project-azorian/no-way-project-azorian.mp4`](project-azorian/no-way-project-azorian.mp4) |
 | A Secret City Under a Hotel (45s) | [`greenbrier-bunker/no-way-greenbrier-bunker.mp4`](greenbrier-bunker/no-way-greenbrier-bunker.mp4) |
+| The Man Behind Almost Every Microphone (43s) | [`james-west/no-way-james-west.mp4`](james-west/no-way-james-west.mp4) |
 
 ## Long form
 
