@@ -61,6 +61,7 @@ Each episode folder holds the finished MP4 plus the code that renders it.
 | The Cold War Vampire Operation (Philippines, 1950s, 49s) | [`aswang-psywar/no-way-aswang-psywar.mp4`](aswang-psywar/no-way-aswang-psywar.mp4) |
 | Michael Jackson Wanted to Buy Marvel (1990s, 46s) | [`mj-marvel/no-way-mj-marvel.mp4`](mj-marvel/no-way-mj-marvel.mp4) |
 | From Slavery to Founding a Town: Allen Allensworth (49s) | [`allensworth/no-way-allensworth.mp4`](allensworth/no-way-allensworth.mp4) |
+| Michigan Held a Funeral for 29,188 Frozen Pizzas (1973, 49s) | [`pizza-funeral/no-way-pizza-funeral.mp4`](pizza-funeral/no-way-pizza-funeral.mp4) |
 
 ## Long form
 
