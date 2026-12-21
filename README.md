@@ -64,6 +64,7 @@ Each episode folder holds the finished MP4 plus the code that renders it.
 | Michigan Held a Funeral for 29,188 Frozen Pizzas (1973, 49s) | [`pizza-funeral/no-way-pizza-funeral.mp4`](pizza-funeral/no-way-pizza-funeral.mp4) |
 | Mike Tyson Had Three Pet Tigers (45s) | [`tyson-tigers/no-way-tyson-tigers.mp4`](tyson-tigers/no-way-tyson-tigers.mp4) |
 | Niagara Falls Went Silent, 1848 (47s) | [`niagara-1848/no-way-niagara-1848.mp4`](niagara-1848/no-way-niagara-1848.mp4) |
+| The CIA's Submarine Heist (47s) | [`project-azorian/no-way-project-azorian.mp4`](project-azorian/no-way-project-azorian.mp4) |
 
 ## Long form
 
