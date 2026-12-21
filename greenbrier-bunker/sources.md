@@ -1,0 +1,14 @@
+# Sources: a secret city under a hotel (the Greenbrier bunker)
+
+| Claim | Source |
+|---|---|
+| A Cold War bunker (Project Greek Island) was completed under the Greenbrier resort, White Sulphur Springs, West Virginia, in 1962 | [Smithsonian](https://www.smithsonianmag.com/history/the-town-that-kept-its-nuclear-bunker-a-secret-for-three-decades-180984107/) · [Atomic Heritage Foundation](https://ahf.nuclearmuseum.org/ahf/history/greenbrier-bunker/) · [Wikipedia: Project Greek Island](https://en.wikipedia.org/wiki/Project_Greek_Island) |
+| Work began around 1958–59 (*sources differ; the timeline marks 1958 as the start*) | [NPR](https://www.npr.org/2011/03/26/134379296/the-secret-bunker-congress-never-used) · [Atomic Heritage Foundation](https://ahf.nuclearmuseum.org/ahf/history/greenbrier-bunker/) |
+| It was built to shelter Congress (535 members: 435 House, 100 Senate) after a nuclear attack | [NPR](https://www.npr.org/2011/03/26/134379296/the-secret-bunker-congress-never-used) · [Wikipedia](https://en.wikipedia.org/wiki/Project_Greek_Island) |
+| It had dormitory bunks, a large food supply (about six months, refreshed regularly) and a hall for joint sessions of Congress | [Wikipedia](https://en.wikipedia.org/wiki/Project_Greek_Island) · [Atomic Heritage Foundation](https://ahf.nuclearmuseum.org/ahf/history/greenbrier-bunker/) |
+| The Exhibit Hall was used by the hotel for conventions, with blast doors hidden behind walls (*door weight: about 25 tons in most accounts, 30 in some; shown as "~25 TONS"*) | [Atlas Obscura](https://atlasobscura.com/places/congressional-fallout-shelter-at-the-greenbrier-resort) · [Slate / Atlas Obscura](https://www.slate.com/blogs/atlas_obscura/2013/08/16/behind_a_false_wall_at_west_virginia_s_ritzy_greenbrier_resort_is_a_cold.html) |
+| The government staff who maintained it worked under cover as a TV repair company, Forsythe Associates | [NPR transcript](https://www.npr.org/transcripts/134379296) · [Smithsonian](https://www.smithsonianmag.com/history/the-town-that-kept-its-nuclear-bunker-a-secret-for-three-decades-180984107/) |
+| It stayed secret for about 30 years until The Washington Post exposed it in 1992 (Ted Gup's story, May 31, 1992; *the Washington Times ran a story two days earlier, per Smithsonian*) | [Wikipedia](https://en.wikipedia.org/wiki/Project_Greek_Island) · [Smithsonian](https://www.smithsonianmag.com/history/the-town-that-kept-its-nuclear-bunker-a-secret-for-three-decades-180984107/) |
+| The bunker is now open for tours | [Wikipedia](https://en.wikipedia.org/wiki/Project_Greek_Island) · [Atlas Obscura](https://atlasobscura.com/places/congressional-fallout-shelter-at-the-greenbrier-resort) |
+
+All visuals are coded illustrations: a generic white grand hotel in cream shapes (not the real facade), a conceptual cross-section, generic silhouettes, and a newspaper with no real masthead (labelled "NOT THE REAL PAGE").
