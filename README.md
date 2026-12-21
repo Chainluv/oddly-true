@@ -57,6 +57,7 @@ Each episode folder holds the finished MP4 plus the code that renders it.
 | The Pope Who Put a Dead Man on Trial (Cadaver Synod, 897, 43s) | [`cadaver-synod/no-way-cadaver-synod.mp4`](cadaver-synod/no-way-cadaver-synod.mp4) |
 | The Woman Who Became a Pharaoh and Was Erased From History (Hatshepsut, 48s) | [`hatshepsut/no-way-hatshepsut.mp4`](hatshepsut/no-way-hatshepsut.mp4) |
 | The McDonald's Monopoly Game Was Rigged for Years (1989–2001, 45s) | [`monopoly-fraud/no-way-monopoly-fraud.mp4`](monopoly-fraud/no-way-monopoly-fraud.mp4) |
+| They Stole a Beach (Jamaica, 2008, 43s) | [`stolen-beach/no-way-stolen-beach.mp4`](stolen-beach/no-way-stolen-beach.mp4) |
 
 ## Long form
 

@@ -1,0 +1,16 @@
+# Sources: They Stole a Beach (Coral Spring, Jamaica, 2008)
+
+| Claim (as said or shown) | Source |
+|---|---|
+| In 2008, sand was stolen from a beach at Coral Spring, near Duncans, Trelawny, on Jamaica's north coast (the theft was discovered in July 2008) | [Jamaica Observer, "This day in Jamaican history: thieves steal a beach in Trelawny" (2020)](https://www.jamaicaobserver.com/news/this-day-in-jamaican-history-thieves-steal-a-beach-in-trelawny); [Mail & Guardian / Reuters (Oct 2008)](https://mg.co.za/article/2008-10-21-jamaican-police-left-stranded-after-thieves-steal-a-beach/) |
+| Developers had planned a luxury resort there (owners: Felicitas Ltd), and the plan stalled after the sand vanished | [Maclean's, "Who stole an entire beach in Jamaica?"](https://macleans.ca/news/world/who-stole-an-entire-beach-in-jamaica/); [NBC News / AP](https://www.nbcnews.com/id/wbna27400598) |
+| "Around 500 truckloads" of sand were removed (**the early estimate**, so it's labelled EARLY ESTIMATE on screen) | [Jerusalem Post, "Jamaica investigates theft of 500 truckloads of sand"](https://m.jpost.com/international/jamaica-investigates-theft-of-500-truckloads-of-sand); [Daily Beast, "Missing: One Beach"](https://www.thedailybeast.com/missing-one-beach/) |
+| Sand is valuable to construction and tourism; police suspected it was sold on to other businesses (hotels) | [Mail & Guardian / Reuters](https://mg.co.za/article/2008-10-21-jamaican-police-left-stranded-after-thieves-steal-a-beach/); [Wikipedia: Sand theft](https://en.wikipedia.org/wiki/Sand_theft); [Jamaica Observer (Oct 2008)](https://www.jamaicaobserver.com/2008/10/21/stolen-sand-story-surfaces-in-british-media/) |
+| Arrests were reported | [Jamaica Observer, "Fifth suspect arrested in sand theft probe" (Jan 2009)](https://www.jamaicaobserver.com/2009/01/25/fifth-suspect-arrested-in-sand-theft-probe/); [Jamaica Gleaner](https://past.jamaica-gleaner.com/power/5182) |
+| "The case was never clearly solved" / UNRESOLVED | [Jamaica Observer 2020 retrospective](https://www.jamaicaobserver.com/news/this-day-in-jamaican-history-thieves-steal-a-beach-in-trelawny) (says the probe produced no convictions) |
+
+## Hedges and disputed points
+- **Truckloads:** "~500" is the widely reported 2008 estimate. In a 2011 civil trial (Felicitas sued for about US$8M), the figure cited was roughly 250 truckloads ([Jamaica Observer, July 2011](https://www.jamaicaobserver.com/2011/07/05/photo-video-evidence-presented-at-sand-theft-trial/)). That's why the video says "estimated" and "around", and shows EARLY ESTIMATE.
+- **Where the sand went:** the civil suit alleged the sand went to hotels in western Jamaica, and the defendant company denied it. I couldn't confirm a verdict, so the video names no hotel and says only "police suspected it was sold on".
+- **Arrests vs. outcome:** reports from 2008–09 describe several suspects arrested or charged. The 2020 Observer retrospective says the case was never resolved, so the narration says "arrests were reported, but the case was never clearly solved".
+- **Visuals:** the map is stylized (not to scale) and the beach, trucks and case file are illustrations, labelled on screen. The case file is a show graphic, not a police document.
