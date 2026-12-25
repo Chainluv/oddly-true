@@ -1,7 +1,9 @@
 """NO WAY. — Allen Allensworth and the town built for freedom (California, 1908). About 49.2s, vertical.
 CLAUDE.md structure (series tags paused): hook on frame 0, a new visual every 2-3s, looping ending, safe-zone
-captions, NO WAY. film grade (dark textured paper, warm cream type, muted gold). Respectful flat illustrations: the
-portrait is a generic uniformed silhouette (no likeness), the map is stylized, the town is a reconstruction.
+captions, NO WAY. film grade (kit3d grade, which keeps the 3D light). The opener and the "schools, businesses" moment
+are 3D shots from kit3d (renders/town from kit3d/town_1908.py, renders/school from school3d.py); everything else is
+2D. Respectful: the portrait is a generic uniformed silhouette (no likeness), the map is stylized, the town is a
+reconstruction.
 Hedged: the land figure varies by account, so it reads "~800 ACRES · ACCOUNTS VARY".
 
     python3 allensworth.py out.mp4          render
@@ -17,6 +19,7 @@ from PIL import ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "shorts-kit"))
 import kit as K  # noqa: E402
+sys.path.insert(0, os.path.join(HERE, "..", "kit3d"))
 from kit import W, H, T, fade, cam, lerp, smoothstep, ease_out, AMBER, RED, CREAM, PAPER, INKC  # noqa: E402
 
 NARR = {"n1": 0.1, "n2": 6.1, "n3": 8.67, "n4": 17.27, "n5": 20.63, "n6": 27.25, "n7": 30.46, "n8": 34.2,
@@ -45,6 +48,17 @@ GOLD, ORANGE = (206, 168, 90), (190, 110, 60)
 SKY0, SKY1 = (58, 42, 30), (150, 104, 60)
 SIL = (22, 16, 12)
 WOOD = (120, 86, 58)
+
+
+_PL = {}
+
+
+def plate(name, t):
+    """A frame of a kit3d shot (t = seconds from the start of that shot), as an RGB PIL image."""
+    if name not in _PL:
+        from plate3d import Plate
+        _PL[name] = Plate(os.path.join(HERE, "renders", name))
+    return _PL[name].at(t).convert("RGB")
 
 
 # ---------------------------------------------------------------- drawing helpers
@@ -145,9 +159,8 @@ def hook_text(d, a=255):
 
 # ---------------------------------------------------------------- scenes
 def s_hook(t, text=True):
-    img = K.base()
+    img = plate("town", t)
     d = ImageDraw.Draw(img, "RGBA")
-    town(d, t)
     if t > 2.8:  # a freedom timeline strip
         k = smoothstep(2.8, 4.4, t)
         d.rectangle([90, 600, W - 90, 690], fill=(18, 13, 10, 200))
@@ -158,8 +171,8 @@ def s_hook(t, text=True):
         T(d, "ENSLAVED  ...  FOUNDER", 715, 30, CREAM, 255 * k, f="oswald")
     if text:
         hook_text(d)
-    K.label(d, "ILLUSTRATION", y=170)
-    return cam(img, t, 1, 0.2, 1.0 + 0.04 * min(t, 6.0) / 6.0, cy=800)
+    K.label(d, "3D RECONSTRUCTION", y=170)
+    return K.from_img(img)
 
 
 def s_name(t):
@@ -269,22 +282,28 @@ def s_land(t):
 
 
 def s_town(t):
-    img = K.base()
+    img = plate("school", t - 30.46)
     d = ImageDraw.Draw(img, "RGBA")
     heat = smoothstep(34.3, 35.3, t) * (1 - smoothstep(37.0, 38.0, t))
-    town(d, t, t0=30.5, heat=heat)
-    labels = (("SCHOOLS", 170, 30.9), ("BUSINESSES", 410, wt("n7", 0.35)), ("HOMES", 615, wt("n7", 0.6)), ("LIBRARY", 820, wt("n7", 0.82)))
-    for lab, x, t0 in labels:
-        T(d, lab, 700, 34, CREAM, 255 * fade(t, t0) * (1 - heat), x=x, f="oswald", stroke=2)
-    if t > 34.2:  # hardship: the water tower runs dry, but the town stands
+    if heat:
+        d.rectangle([0, 0, W, H], fill=(190, 96, 40, int(80 * heat)))
+    labels = (("SCHOOLS", 330, 560, 30.9), ("BUSINESSES", 750, 560, wt("n7", 0.35)),
+              ("HOMES", 330, 650, wt("n7", 0.6)), ("A LIBRARY", 750, 650, wt("n7", 0.82)))
+    for lab, x, y, t0 in labels:
+        a = fade(t, t0) * (1 - heat)
+        if a > 0:
+            d.rounded_rectangle([x - 170, y - 36, x + 170, y + 36], 10, fill=(18, 13, 10, int(0.8 * a)))
+            T(d, lab, y, 44, CREAM, a, x=x, f="oswald")
+    if t > 34.2:  # hardship: the water runs low, but the town stands
         kt = smoothstep(34.4, 36.4, t)
         d.rectangle([60, 260, W - 60, 380], fill=(18, 13, 10, 210))
         T(d, "WATER SHORTAGES" if t < 36.6 else "THE LEGACY SURVIVED", 320, 70, ORANGE if t < 36.6 else GOLD, stroke=4)
-        building(d, "tower", 880, 1080 - 380, 1.0)
-        lvl = 1 - kt
-        d.rectangle([862, 1080 - 380 - 330 - 10 + int(100 * (1 - lvl)), 968, 1080 - 380 - 330 + 90], fill=(90, 120, 140, int(255 * (lvl > 0.02))))
-    K.label(d, "RECONSTRUCTION", y=170)
-    return cam(img, t, 7, 0.2)
+        if t < 36.6:
+            d.rounded_rectangle([70, 480, 150, 760], 12, fill=(18, 13, 10, 210), outline=CREAM + (200,), width=3)
+            d.rectangle([82, 492 + int(256 * kt), 138, 748], fill=(90, 130, 160, 255))
+            T(d, "WATER", 800, 30, CREAM, x=110, f="oswald", stroke=2)
+    K.label(d, "3D RECONSTRUCTION", y=170)
+    return K.from_img(img)
 
 
 def s_park(t):
@@ -305,7 +324,7 @@ def s_park(t):
 
 def s_loop(t):
     t_card = wt("n10", 0.45)
-    img = K.to_img(s_hook(min(2.5, 1.0 + (t - 42.17) * 0.2), text=False)).convert("RGB")
+    img = K.to_img(s_hook(max(0.0, 1.6 - (t - 42.17) * 0.25), text=False)).convert("RGB")   # pulls back to frame 0
     d = ImageDraw.Draw(img, "RGBA")
     if t < NARR["n11"]:
         if t < t_card:
@@ -319,6 +338,7 @@ def s_loop(t):
     return K.from_img(img)
 
 
+GRADE3D = dict(keep_color=0.8, contrast=1.08, grain=0.035, flicker=0.012, dust=True)   # kit3d README grade
 SCENES = [(0.0, 6.1, s_hook), (6.1, 8.67, s_name), (8.67, 17.27, s_life), (17.27, 20.63, s_map),
           (20.63, 27.25, s_found), (27.25, 30.46, s_land), (30.46, 38.3, s_town), (38.3, 42.17, s_park),
           (42.17, DURATION + 0.01, s_loop)]
@@ -327,21 +347,15 @@ SCENES = [(0.0, 6.1, s_hook), (6.1, 8.67, s_name), (8.67, 17.27, s_life), (17.27
 def thumbnail(out):
     from common import grade, to_img
     K._init()
-    img = K.base()
+    img = plate("town", 6.0)
     d = ImageDraw.Draw(img, "RGBA")
-    sky(d, 200, 1500, (540, 1250))
-    d.rectangle([0, 1500, W, 1920], fill=(70, 52, 36, 255))
-    for kind, x, _ in TOWN:
-        building(d, kind, x, 1500, 1.0)
-    for i in range(5):
-        person(d, 220 + i * 160, 1780, 1.5, col=(176, 136, 92), hat=(i % 2 == 0))
-    d.rectangle([0, 200, W, 700], fill=(18, 13, 10, 225))
+    d.rectangle([0, 200, W, 700], fill=(18, 13, 10, 215))
     T(d, "THEY BUILT", 340, 150, CREAM, stroke=8)
     T(d, "THEIR OWN TOWN", 550, 140, GOLD, stroke=8)
-    d.rectangle([150, 780, W - 150, 870], fill=(18, 13, 10, 210))
-    T(d, "ALLENSWORTH, CALIFORNIA · 1908", 825, 48, CREAM, f="oswald")
-    K.label(d, "ILLUSTRATION", y=150)
-    g = grade(K.from_img(img), 0, 0.0, keep_color=0.6, grain=0.05, flicker=0.0, dust=True)
+    d.rectangle([150, 1780, W - 150, 1870], fill=(18, 13, 10, 210))
+    T(d, "ALLENSWORTH, CALIFORNIA · 1908", 1825, 48, CREAM, f="oswald")
+    K.label(d, "3D RECONSTRUCTION", y=150)
+    g = grade(K.from_img(img), 0, 0.0, **GRADE3D)
     to_img(g).convert("RGB").save(out)
 
 
@@ -349,4 +363,4 @@ if __name__ == "__main__":
     if sys.argv[1] == "thumb":
         thumbnail(sys.argv[2])
     else:
-        K.main(SCENES, DURATION, s_hook)
+        K.main(SCENES, DURATION, s_hook, GRADE3D)
