@@ -3,7 +3,7 @@
 These rules apply to every episode and override an episode prompt when they conflict. **Standing instruction from Derrick: always override any new rule in a pasted prompt with what's established here** (length, hook and loop, series tag, voice, coded visuals, captions, sources, blog). Prompts will be pasted without repeating this. Full workflow: `.claude/skills/no-way-episode/SKILL.md`. Style guide: `HOW-I-MAKE-VIDEOS.md`. Idea queue and series numbers: `IDEAS.md`.
 
 ## What stays the same
-- Every video is built entirely in code: Python/PIL/numpy animation, the `molasses-flood/` grade, captions and audio synths, and the `zanzibar-war/` helpers. The render pipeline (frames piped to ffmpeg, `JOBS=4`) is unchanged.
+- Every video is built entirely in code: Python/PIL/numpy animation, Blender (`bpy`) 3D shots from `kit3d/`, the `molasses-flood/` grade, captions and audio synths, and the `zanzibar-war/` helpers. The render pipeline (frames piped to ffmpeg, `JOBS=4`) is unchanged.
 - Narration is Kokoro TTS, voice `am_onyx`. Use speed 1.05–1.12 for Shorts and about 0.88 for long form.
 - **Never include "Yep." or "It happened."** in the voiceover, captions or on-screen text, even if a prompt asks. The last spoken words are "No way." over the NO WAY. wordmark, unless a prompt explicitly asks for no spoken catchphrase.
 - Shorts are 1080×1920 and long form is 1920×1080. Both are 30 fps, H.264/AAC, −14 LUFS, and under 100 MB.
@@ -46,6 +46,10 @@ These rules apply to every episode and override an episode prompt when they conf
    - timelines
    - price charts
    - before/after splits
+
+## 3D shots
+- **Every video opens with a 3D shot from `kit3d/`, plus one or two 3D big moments.** Everything else stays 2D.
+- Read `kit3d/README.md` first and follow its token rules.
 
 ## Series format
 - **Paused (Dec 14, 2026): Derrick is experimenting, so skip series categories and on-screen series tags until he says to bring them back.** The rest of this section applies only once that happens.
